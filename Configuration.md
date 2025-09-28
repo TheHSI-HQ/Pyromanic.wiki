@@ -1,4 +1,4 @@
-### Default Config:
+### Default Config
 ```yaml
 ## (C) 2025 TheHSI
 ## All rights reserved
